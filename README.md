@@ -256,25 +256,6 @@ Para preparar o projeto localmente, será necessário:
 
 ## 📸 Capturas de tela
 
-As capturas de tela do aplicativo podem ser adicionadas futuramente em uma pasta chamada:
-
-```text
-screenshots/
-```
-
-Sugestão de organização:
-
-```text
-screenshots/
-├── home.png
-├── add-book.png
-├── edit-book.png
-└── delete-confirmation.png
-```
-
-Depois de adicionar as imagens ao repositório, elas podem ser exibidas nesta seção:
-
-<!--
 ### Biblioteca
 
 ![Tela da biblioteca](./screenshots/home.png)
@@ -290,7 +271,6 @@ Depois de adicionar as imagens ao repositório, elas podem ser exibidas nesta se
 ### Confirmação de exclusão
 
 ![Confirmação de exclusão](./screenshots/delete-confirmation.png)
--->
 
 ## 🚧 Possíveis evoluções
 
@@ -328,5 +308,3 @@ Desenvolvido por **Karen Ribeiro Oliveira**.
 ## 📄 Licença
 
 Este projeto foi desenvolvido para fins de estudo e portfólio.
-
-Caso queira permitir formalmente o uso, a modificação e a distribuição do código, adicione ao repositório um arquivo `LICENSE`, como a licença MIT.
