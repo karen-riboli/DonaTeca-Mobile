@@ -303,7 +303,9 @@ O objetivo foi aplicar conceitos como:
 
 ## 👩‍💻 Autora
 
-Desenvolvido por **Karen Ribeiro Oliveira**.
+Desenvolvido por **Karen Riboli**.
+
+- GitHub: https://github.com/karen-riboli
 
 ## 📄 Licença
 
